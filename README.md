@@ -6,21 +6,13 @@ Nótt and Dagr, the dark and light variants of [NOTT theme](https://github.com/n
 
 ## Install
 
-1. Open Zed.
-2. Open the Extensions view with `cmd-shift-x` on macOS or `ctrl-shift-x` on Linux.
-3. Search for `NOTT Theme` and select **Install**.
-4. Open the Theme Selector with `cmd-k cmd-t` and choose **NOTT Nótt** or **NOTT Dagr**.
-
-## Manual install
-
-1. Clone this repository:
+1. Download the theme into Zed's themes folder:
 
    ```sh
-   git clone https://github.com/nott-theme/zed.git
+   curl -fsSLo ~/.config/zed/themes/nott.json --create-dirs https://raw.githubusercontent.com/nott-theme/zed/main/themes/nott.json
    ```
 
-2. Copy `themes/nott.json` to `~/.config/zed/themes/nott.json`.
-3. Open Zed, open the Theme Selector with `cmd-k cmd-t`, and choose **NOTT Nótt** or **NOTT Dagr**.
+2. Open Zed, open the Theme Selector with `cmd-k cmd-t` on macOS or `ctrl-k ctrl-t` on Linux, and choose **NOTT Nótt** or **NOTT Dagr**.
 
 ## Contributing
 
