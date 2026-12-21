@@ -1,6 +1,6 @@
 # NOTT for Zed
 
-Nótt and Dagr, the dark and light variants of [NOTT theme](https://github.com/nott-theme/nott), for Zed.
+Nótt, Rökkr and Dagr, the dark, graphite and light variants of [NOTT theme](https://github.com/nott-theme/nott), for Zed.
 
 <!-- screenshot -->
 
@@ -12,7 +12,7 @@ Nótt and Dagr, the dark and light variants of [NOTT theme](https://github.com/n
    curl -fsSLo ~/.config/zed/themes/nott.json --create-dirs https://raw.githubusercontent.com/nott-theme/zed/main/themes/nott.json
    ```
 
-2. Open Zed, open the Theme Selector with `cmd-k cmd-t` on macOS or `ctrl-k ctrl-t` on Linux, and choose **NOTT Nótt** or **NOTT Dagr**.
+2. Open Zed, open the Theme Selector with `cmd-k cmd-t` on macOS or `ctrl-k ctrl-t` on Linux, and choose **NOTT Nótt**, **NOTT Rökkr** or **NOTT Dagr**.
 
 ## Contributing
 
